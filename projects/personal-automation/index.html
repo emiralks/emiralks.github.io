@@ -46,11 +46,12 @@ footer{border-top:1px solid var(--line);padding:22px 0 32px;color:var(--muted);f
 <h2>Who can use it</h2>
 <p>This is a single-user tool. It is used only by me, with my own Google account. It is not offered as a service to anyone else.</p>
 <h2>Google Calendar access</h2>
-<p>The app requests two narrow permissions:</p>
+<p>The app requests three narrow, calendar-only permissions:</p>
 <table>
 <tr><th>Scope</th><th>Why</th></tr>
 <tr><td><code>calendar.app.created</code></td><td>Create calendars for the app and manage events only on those calendars.</td></tr>
 <tr><td><code>calendar.events.readonly</code></td><td>Read my events to show today's schedule and avoid scheduling conflicts.</td></tr>
+<tr><td><code>calendar.calendarlist.readonly</code></td><td>See which calendars I am subscribed to, so the schedule includes all of them.</td></tr>
 </table>
 <p>It cannot read email, files, contacts or any other Google data. See the <a href="/projects/personal-automation/privacy.html">privacy policy</a> for details.</p>
 </main>
