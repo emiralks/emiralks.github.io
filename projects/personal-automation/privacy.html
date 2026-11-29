@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111815">
+<script>(()=>{let t='dark';try{t=localStorage.getItem('emir-theme')||'dark'}catch(e){}document.documentElement.dataset.theme=t==='light'?'light':'dark';})();</script>
+<style>
+:root{color-scheme:light;--paper:#f8f7f4;--ink:#202a38;--muted:#596371;--line:#dcdedc;--navy:#243c59;--soft:#eef0ed}
+:root[data-theme="dark"]{color-scheme:dark;--paper:#111815;--ink:#ecf1ec;--muted:#aab8ae;--line:#304037;--navy:#9ed4af;--soft:#1a261f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.7}
+a{color:var(--navy);text-underline-offset:4px}
+.wrap{max-width:760px;margin:auto;padding:0 32px}
+header{display:flex;justify-content:space-between;align-items:center;padding:28px 0;border-bottom:1px solid var(--line)}
+.brand{font-size:20px;font-weight:750;letter-spacing:-1px;color:var(--ink);text-decoration:none}.brand span{color:#74879a}
+nav{display:flex;gap:22px;font-size:13px}nav a{color:var(--ink);text-decoration:none}
+main{padding:64px 0}
+.kicker{font-size:11px;letter-spacing:.17em;font-weight:650;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(38px,6vw,56px);letter-spacing:-.04em;line-height:1.1;margin:0 0 24px}
+h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:26px;letter-spacing:-.02em;margin:44px 0 12px}
+p,li{color:var(--muted);font-size:15px}
+code{background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-size:13px;color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--ink);font-weight:550}td{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:22px 0 32px;color:var(--muted);font-size:12px}
+@media(max-width:650px){.wrap{padding:0 22px}main{padding:44px 0}}
+</style>
+<meta name="description" content="Privacy policy for Personal Automation, a single-user project by Emir Alakus.">
+<title>Privacy Policy — Personal Automation | Emir Alakus</title>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="/">Emir<span>.</span></a><nav><a href="/">Home</a><a href="/projects/personal-automation/">Project</a></nav></header>
+<main>
+<p class="kicker">Personal Automation</p>
+<h1>Privacy Policy</h1>
+<p>Last updated: November 28, 2026</p>
+<p>Personal Automation ("the app") is a personal, single-user tool built and used by Emir Alakus. It is not offered to the public. This policy explains how the app handles Google user data.</p>
+<h2>Data the app accesses</h2>
+<p>With my authorization, the app uses the Google Calendar API with these scopes only:</p>
+<ul>
+<li><code>https://www.googleapis.com/auth/calendar.app.created</code> — to create calendars for the app and create, change and delete events on those calendars.</li>
+<li><code>https://www.googleapis.com/auth/calendar.events.readonly</code> — to read calendar events in order to display my schedule.</li>
+</ul>
+<p>The app does not access Gmail, Google Drive, contacts, photos or any other Google service.</p>
+<h2>How the data is used</h2>
+<p>Calendar data is used only to provide the app's features to me: showing my schedule and adding coursework deadlines and study blocks to the app's own calendars. It is not used for advertising, profiling, or any other purpose.</p>
+<h2>Storage and security</h2>
+<ul>
+<li>The app runs locally on my own computer. There is no app server and no database operated for the app.</li>
+<li>OAuth tokens are stored in the operating system's credential store on my computer, not in files or source code.</li>
+<li>Calendar data is processed in memory and is not copied to any other storage.</li>
+</ul>
+<h2>Sharing</h2>
+<p>Google user data is not sold, rented, or shared with any third party. It is not transferred to anyone except as needed to call Google's own APIs.</p>
+<h2>Limited Use</h2>
+<p>The app's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Revoking access and deleting data</h2>
+<p>Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Revoking access invalidates the stored token. Calendars created by the app can be deleted from Google Calendar settings.</p>
+<h2>Contact</h2>
+<p>Questions about this policy can be sent via <a href="https://github.com/emiralks">github.com/emiralks</a>.</p>
+</main>
+<footer>© 2026 Emir Alakus · <a href="/projects/personal-automation/">Personal Automation</a></footer>
+</div>
+</body>
+</html>

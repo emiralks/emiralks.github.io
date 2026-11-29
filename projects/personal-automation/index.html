@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111815">
+<script>(()=>{let t='dark';try{t=localStorage.getItem('emir-theme')||'dark'}catch(e){}document.documentElement.dataset.theme=t==='light'?'light':'dark';})();</script>
+<style>
+:root{color-scheme:light;--paper:#f8f7f4;--ink:#202a38;--muted:#596371;--line:#dcdedc;--navy:#243c59;--soft:#eef0ed}
+:root[data-theme="dark"]{color-scheme:dark;--paper:#111815;--ink:#ecf1ec;--muted:#aab8ae;--line:#304037;--navy:#9ed4af;--soft:#1a261f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.7}
+a{color:var(--navy);text-underline-offset:4px}
+.wrap{max-width:760px;margin:auto;padding:0 32px}
+header{display:flex;justify-content:space-between;align-items:center;padding:28px 0;border-bottom:1px solid var(--line)}
+.brand{font-size:20px;font-weight:750;letter-spacing:-1px;color:var(--ink);text-decoration:none}.brand span{color:#74879a}
+nav{display:flex;gap:22px;font-size:13px}nav a{color:var(--ink);text-decoration:none}
+main{padding:64px 0}
+.kicker{font-size:11px;letter-spacing:.17em;font-weight:650;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(38px,6vw,56px);letter-spacing:-.04em;line-height:1.1;margin:0 0 24px}
+h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:26px;letter-spacing:-.02em;margin:44px 0 12px}
+p,li{color:var(--muted);font-size:15px}
+code{background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-size:13px;color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--ink);font-weight:550}td{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:22px 0 32px;color:var(--muted);font-size:12px}
+@media(max-width:650px){.wrap{padding:0 22px}main{padding:44px 0}}
+</style>
+<meta name="description" content="Personal Automation — a personal project by Emir Alakus that connects his calendar, coursework and email.">
+<title>Personal Automation | Emir Alakus</title>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="/">Emir<span>.</span></a><nav><a href="/">Home</a><a href="/projects/personal-automation/privacy.html">Privacy</a></nav></header>
+<main>
+<p class="kicker">Project</p>
+<h1>Personal Automation</h1>
+<p>A personal automation system I am building with Python and Claude. It keeps my calendar, university coursework, email and internship search organized so that routine tasks run on their own.</p>
+<h2>What it does</h2>
+<ul>
+<li><strong>Calendar:</strong> creates a dedicated Google Calendar for coursework and adds assignment deadlines and study blocks to it.</li>
+<li><strong>Coursework:</strong> reads assignment due dates from my university's Canvas account (read-only).</li>
+<li><strong>Daily brief:</strong> summarizes the day's classes, upcoming deadlines and important messages.</li>
+<li><strong>Drafts, not actions:</strong> email replies and internship applications are only drafted. I review and send everything myself.</li>
+</ul>
+<h2>Who can use it</h2>
+<p>This is a single-user tool. It is used only by me, with my own Google account. It is not offered as a service to anyone else.</p>
+<h2>Google Calendar access</h2>
+<p>The app requests two narrow permissions:</p>
+<table>
+<tr><th>Scope</th><th>Why</th></tr>
+<tr><td><code>calendar.app.created</code></td><td>Create calendars for the app and manage events only on those calendars.</td></tr>
+<tr><td><code>calendar.events.readonly</code></td><td>Read my events to show today's schedule and avoid scheduling conflicts.</td></tr>
+</table>
+<p>It cannot read email, files, contacts or any other Google data. See the <a href="/projects/personal-automation/privacy.html">privacy policy</a> for details.</p>
+</main>
+<footer>© 2026 Emir Alakus · <a href="/projects/personal-automation/privacy.html">Privacy policy</a></footer>
+</div>
+</body>
+</html>
